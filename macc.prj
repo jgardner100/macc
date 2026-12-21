@@ -1,0 +1,12 @@
+macc.c	(macc.h mesg.h mdb.h str.h prof.h ndb.h mconst.h journal.h)
+journal.c	(journal.h mconst.h)
+mesg.c	(mesg.h mconst.h)
+ndb.c	(ndb.h)
+mdb.c	(mdb.h mconst.h)
+str.c	(str.h)
+prof.c	(prof.h mconst.h)
+title.c	(title.h)
+cut.c
+a:\exm\lib\jg.obj
+a:\exm\lib\slhstub.lib
+
